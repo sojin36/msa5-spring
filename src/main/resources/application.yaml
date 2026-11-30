@@ -16,8 +16,9 @@ spring:
 # Mybatis 설정
 mybatis:
   mapper-locations: classpath:mapper/*.xml
-  type-aliases-package: org.msa.msa5spring
-
+#  type-aliases-package: org.msa.msa5spring
+  configuration:
+    map-underscore-to-camel-case: true
 
 logging:
   file:
@@ -26,5 +27,5 @@ logging:
     # error > warn > info > debug > trace / error레벨
     # 원래는 warning인데 info로 낮춤!
     root: warn
-    org.msa.msa5spring: error
+    org.msa.msa5spring: debug
 debug: false
